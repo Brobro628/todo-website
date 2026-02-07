@@ -6,7 +6,20 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>My To-Do List</h1>
+  <h1>My Weekly To-Do List</h1>
+
+  <div class="day-selector">
+    <label for="day">Choose a day:</label>
+    <select id="day">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+      <option value="Saturday">Saturday</option>
+      <option value="Sunday">Sunday</option>
+    </select>
+  </div>
 
   <input id="todo-input" type="text" placeholder="Enter a task" />
   <button id="add-btn">Add</button>
