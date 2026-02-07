@@ -1,0 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  max-width: 400px;
+  margin: auto;
+}
+
+li {
+  cursor: pointer;
+  margin: 8px 0;
+}
